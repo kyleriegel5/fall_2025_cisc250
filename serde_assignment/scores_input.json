@@ -1,0 +1,8 @@
+{
+  "name": "Kyle",
+  "wins": {
+    "TicTacToe": 7,
+    "GoFish": 17,
+    "Solitaire": 6
+  }
+}
